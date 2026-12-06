@@ -1,7 +1,9 @@
 
 <h1 align="center">Hi , I'm Vaishnavi</h1>
 <h3 align="center">Engineering My Way Up</h3>
-<img align="right" alt="code" width="400px" src="https://camo.githubusercontent.com/1effdbbd80ddf745de7ea9e4ba346cc9c8d193f6c5f661ee7a8b145d4c8aaa88/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f76322f726573697a653a6669743a313430302f302a7942764135436e455833536434616f642e676966">
+<p align="right">
+  <img src="https://github.com/vaish-poldasu/vaish-poldasu/blob/main/Work_desk_of_Women_Entrepreneur_GIF.gif?raw=true" width="400" alt="Work desk animation">
+</p>
 
 - I’m currently pursuing **B.Tech in Electronics and Communication Engineering (ECE)** from **IIIT Hyderabad**.  
 - I have a strong passion for software development and engineering, particularly in Machine Learning 
